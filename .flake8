@@ -1,0 +1,11 @@
+[flake8]
+ignore = E203, E266, E501, W503, D400, D401, F401, F403, F405
+max-line-length = 89
+max-complexity = 18
+select = B,C,E,F,W,T4,B9,I,D
+
+[isort]
+default_section = THIRDPARTY
+known_django = django
+known_wagtail = wagtail
+sections = FUTURE,STDLIB,DJANGO,WAGTAIL,THIRDPARTY,FIRSTPARTY,LOCALFOLDER

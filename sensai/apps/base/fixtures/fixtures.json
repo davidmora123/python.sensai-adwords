@@ -1,0 +1,34 @@
+[
+    {
+        "model": "base.ProcessStatus",
+        "pk": 1,
+        "fields": {
+            "status": "in_process"
+
+        }
+    },
+    {
+        "model": "base.ProcessStatus",
+        "pk": 2,
+        "fields": {
+            "status": "pending"
+
+        }
+    },
+    {
+        "model": "base.ProcessStatus",
+        "pk": 3,
+        "fields": {
+            "status": "success"
+
+        }
+    },
+    {
+        "model": "base.ProcessStatus",
+        "pk": 4,
+        "fields": {
+            "status": "failure"
+
+        }
+    }
+]

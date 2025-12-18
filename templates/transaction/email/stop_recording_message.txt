@@ -1,0 +1,16 @@
+{% load account %}{% user_display user as user_display %}{% load i18n %}{% autoescape off %}{% blocktrans with site_name=current_site.name site_domain=current_site.domain %}
+
+Hi {{ user_display }}!
+
+
+The recording that started {{ started_date }} of {{ sessions }} sessions was interrupted by user {{ user }} at {{ stopped_date }}.
+
+You can start a new recording whenever you’re ready.
+
+Cheers! 😊
+
+
+Check out the results
+{% endblocktrans %}{% endautoescape %}
+{% blocktrans with site_name=current_site.name site_domain=current_site.domain %}Thank you from sensaimetrics.io!
+sensaimetrics.io{% endblocktrans %}

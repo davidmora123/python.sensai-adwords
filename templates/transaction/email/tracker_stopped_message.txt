@@ -1,0 +1,16 @@
+{% load account %}{% user_display user as user_display %}{% load i18n %}{% autoescape off %}{% blocktrans with site_name=current_site.name site_domain=current_site.domain %}
+
+Hi {{ user_display }}!
+
+We’ve detected you ran out of sessions: you're tracker has stopped recording.
+
+This means losing data, and biasing the results we show you on our platform.
+
+We strongly recommend you to adjust your plan, or just buy add-on sessions, so that you don’t miss anything important!
+
+Good Day!
+
+
+{% endblocktrans %}{% endautoescape %}
+{% blocktrans with site_name=current_site.name site_domain=current_site.domain %}Thank you from sensaimetrics.io!
+sensaimetrics.io{% endblocktrans %}

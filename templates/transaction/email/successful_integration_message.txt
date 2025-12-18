@@ -1,0 +1,20 @@
+{% load account %}{% user_display user as user_display %}{% load i18n %}{% autoescape off %}{% blocktrans with site_name=current_site.name site_domain=current_site.domain %}
+
+Hi {{ user_display }}!
+
+You´ve successfully integrated with {{ plataform }}.
+
+The next step is to come back and see your CLV results.
+
+You can do it right here
+
+app.sensaimetrics.io
+
+To understand how you got those results you can read our blog post on how we calculate your CLV.
+
+We´re here to help if you need anything.
+t.
+
+{% endblocktrans %}{% endautoescape %}
+{% blocktrans with site_name=current_site.name site_domain=current_site.domain %}Thank you from sensaimetrics.io!
+sensaimetrics.io{% endblocktrans %}

@@ -1,0 +1,13 @@
+{% load account %}{% user_display user as user_display %}{% load i18n %}{% autoescape off %}{% blocktrans with site_name=current_site.name site_domain=current_site.domain %}
+
+
+Hi, {{ user_display }}!
+
+This is just a reminder that you need to confirm your email address to start using our service.
+
+{{ activate_url }}
+
+
+{% endblocktrans %}{% endautoescape %}
+{% blocktrans with site_name=current_site.name site_domain=current_site.domain %}Thank you from sensaimetrics.io!
+sensaimetrics.io{% endblocktrans %}

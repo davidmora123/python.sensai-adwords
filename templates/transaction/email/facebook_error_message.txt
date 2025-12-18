@@ -1,0 +1,15 @@
+{% load account %}{% user_display user as user_display %}{% load i18n %}{% autoescape off %}{% blocktrans with site_name=current_site.name site_domain=current_site.domain %}
+
+Hi {{ user_display }}!
+
+We´ve just received an alert that there is a problem with your 
+{{ platform }} integration.
+
+Error: {{error}}
+
+
+Let us know if you have any problem by replying to this email.
+
+{% endblocktrans %}{% endautoescape %}
+{% blocktrans with site_name=current_site.name site_domain=current_site.domain %}Thank you from sensaimetrics.io!
+sensaimetrics.io{% endblocktrans %}

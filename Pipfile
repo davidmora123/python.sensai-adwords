@@ -1,0 +1,76 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+pycryptodome = "==3.15.0"
+boto3  = "==1.24.24"
+django = "==3.2.24"
+django-allauth = "==0.54.0"
+djangorestframework = "==3.12.2"
+djangorestframework-jwt = "==1.11.0"
+mysqlclient = "*"
+django-countries = "*"
+cerberus = "*"
+pymongo = "==3.13.0"
+dnspython = "*"
+django-cors-headers = "*"
+chargebee = "<3,>=2"
+requests = "*"
+pymysql = "*"
+shopifyapi = "==8.2.0"
+google-api-python-client = "*"
+google = "*"
+google-auth-oauthlib = "*"
+"oauth2client" = "*"
+googleads = "==33.0.0"
+google-ads = "*"
+grpcio = "==1.53.2"
+social-auth-core = "==3.3.3"
+social-auth-app-django = "==4.0.0"
+django-crontab = "*"
+python-dotenv = "*"
+facebookads = "*"
+"mailchimp3" = "*"
+hashids = "*"
+pytz = "*"
+django-rest-auth = {extras = ["with_social"],version = "*"}
+jmespath = "*"
+pandas = "==1.3.5"
+attrdict = "*"
+dataclasses = "*"
+facebook-business = "*"
+django-filter = "*"
+django-anymail = "*"
+pillow = "*"
+requests-oauthlib = "*"
+klaviyo = "==2.0.4"
+django-mysql = "==3.10.0"
+django-extensions = "*"
+watchtower = "*"
+coverage = "*"
+testcontainers = "*"
+
+[dev-packages]
+pylint = "*"
+"autopep8" = "*"
+pylint-django = "*"
+django-extensions = "*"
+pep8 = "*"
+cprofilev = "*"
+matplotlib = "*"
+flake8 = "*"
+flake8-isort = "*"
+flake8-docstrings = "*"
+black = "*"
+
+[requires]
+python_version = "3.7"
+
+[pipenv]
+allow_prereleases = true
+
+[scripts]
+django = "python ./manage.py runserver"
+manage = "python ./manage.py"

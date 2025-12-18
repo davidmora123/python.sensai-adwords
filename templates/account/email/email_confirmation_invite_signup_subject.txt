@@ -1,0 +1,4 @@
+{% load i18n %}
+{% autoescape off %}
+{% blocktrans %}You've been added as user to SensaiMetrics{% endblocktrans %}
+{% endautoescape %}

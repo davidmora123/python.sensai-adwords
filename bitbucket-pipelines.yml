@@ -1,0 +1,25 @@
+# This is a sample build configuration for Docker.
+image: atlassian/default-image:2
+
+pipelines:
+  default:
+    - step:
+        script:
+          - echo "This script runs on all branches that don't have any specific pipeline assigned in 'branches'"
+  branches:
+    new-container:
+      - step:
+          name: Deploy to dev
+          deployment: develop
+          services:
+            - docker
+          script:
+            - docker build -t $IMAGE_NAME .
+
+            # use the pipe to push to AWS ECR
+            - pipe: atlassian/aws-ecr-push-image:1.0.1
+              variables:
+                AWS_ACCESS_KEY_ID: $AWS_ACCESS_KEY_ID
+                AWS_SECRET_ACCESS_KEY: $AWS_SECRET_ACCESS_KEY
+                AWS_DEFAULT_REGION: $AWS_DEFAULT_REGION
+                IMAGE_NAME: $IMAGE_NAME

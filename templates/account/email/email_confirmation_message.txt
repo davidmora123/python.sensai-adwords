@@ -1,0 +1,15 @@
+{% load account %}{% user_display user as user_display %}{% load i18n %}{% autoescape off %}{% blocktrans with site_name=current_site.name site_domain=current_site.domain %}
+
+Hi, {{ user_display }}!
+
+Welcome to Sensai Metrics
+
+Before you can start using our service, you need to confirm your email address.
+{{ activate_url }}
+We recommend you to read our blog post on how we calculate your CLV.
+We'll be here to help you every step of the way
+Hope you enjoy our service. We are excited to see what comes next!
+
+{% endblocktrans %}{% endautoescape %}
+{% blocktrans with site_name=current_site.name site_domain=current_site.domain %}Thank you from sensaimetrics.io!
+sensaimetrics.io{% endblocktrans %}

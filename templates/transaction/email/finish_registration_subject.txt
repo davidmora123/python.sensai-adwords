@@ -1,0 +1,4 @@
+{% load i18n %}
+{% autoescape off %}
+{% blocktrans %}Don't Forget to Complete your Registration!{% endblocktrans %}
+{% endautoescape %}

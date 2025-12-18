@@ -1,0 +1,8 @@
+order_number,purchase_date,client_email,category,order_total,country,state,city,zip,payment_processor,product_name
+625973074-8,03/01/2018 00:00:00,ktolliday0@icq.com,Man,$8.68,México,Ciudad de México,Tarragona,57840,Paypal,Kids
+315908588-0,03/19/2018 00:00:00,elipson1@wordpress.org,Shoes,$4.11,USA,Ciudad de Ḿéxico,Vovchans’k,58950,Paypal,Jewelery
+210553513-5,10/13/2017 00:00:00,nbendare2@sciencedirect.com,Brand,$2.38,Italy,Sinaloa,Salanegara,30000,Debit,Music
+906933042-3,07/17/2018 00:00:00,apellamonuten3@cornell.edu,Heels,$7.93,Germany,Durango,Foz do Arelho,6070,Credit Card,Home
+576998858-4,07/25/2018 00:00:00,beddisford4@bbc.co.uk,Accessories,$9.79,México,Nuevo León,Naghalin,60640,Paypal,Tools
+763175768-2,08/20/2018 00:00:00,medwick5@toplist.cz,Tech,"$5,40",México,Guanajuato,Baishan,57810,jcb,Automotive
+886239730-5,06/01/2018 00:00:00,mkimmel6@freewebs.com,Tech,$8.89,México,Puebla,Zdiby,56123,maestro,Music

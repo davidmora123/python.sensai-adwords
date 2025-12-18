@@ -1,0 +1,13 @@
+{% load account %}{% user_display user as user_display %}{% load i18n %}{% autoescape off %}{% blocktrans with site_name=current_site.name site_domain=current_site.domain %}
+
+Welcome to Sensai {{ user_display }}!
+
+The next step is integrating with your ecommerce platform, you can do it right here 
+
+app.sensaimetrics.io/integrations
+
+If you have any problem just let us know responding to this email and we´ll help you fix it.
+
+{% endblocktrans %}{% endautoescape %}
+{% blocktrans with site_name=current_site.name site_domain=current_site.domain %}Thank you from sensaimetrics.io!
+sensaimetrics.io{% endblocktrans %}
